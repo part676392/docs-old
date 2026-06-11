@@ -18,7 +18,7 @@
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
+[data-theme="dark"] {
   --ifm-color-primary: #16a0dd;
   --ifm-color-primary-dark: #148fc7;
   --ifm-color-primary-darker: #127fb1;
@@ -30,7 +30,7 @@
 }
 
 .header-github-link::before {
-  content: '';
+  content: "";
   width: 24px;
   height: 24px;
   display: flex;
@@ -42,6 +42,19 @@
 
 .header-github-link:hover::before {
   background-color: var(--ifm-navbar-link-hover-color);
+}
+
+.theme-doc-markdown,
+.theme-doc-breadcrumbs,
+.theme-doc-footer,
+.pagination-nav {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.theme-doc-markdown {
+  width: 100%;
 }
 
 .cardContainer {
